@@ -1,0 +1,14 @@
+json
+{
+  "schemaVersion": 1,
+  "id": "rosemod",
+  "version": "1.0.0",
+  "name": "RoseMod",
+  "environment": "client",
+  "entrypoints": { "client": ["com.rosemod.rw.RoseMod"] },
+  "depends": {
+    "fabricloader": ">=0.16",
+    "minecraft": "~1.21",
+    "fabric-api": "*"
+  }
+}
